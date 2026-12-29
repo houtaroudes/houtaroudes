@@ -7,12 +7,14 @@ The work I point people at first: [Random Web Dev](https://random-learning-webde
 
 # Featured Projects:
 
-1. [Random Web Dev](https://random-learning-webdev-site.vercel.app) · [code](https://github.com/houtaroudes/Random-Learning-WebDev)
-2. [PixelPodWeb](https://pixelpodweb.vercel.app) · [code](https://github.com/houtaroudes/PixelPodWeb)
-3. [St. Joseph Village](https://st-joseph-village.vercel.app) · [code](https://github.com/houtaroudes/st-joseph-village)
-4. [Trey KICKs](https://trey-kicks.vercel.app)
-5. [marka.](https://marka-store-houtaroudes-projects.vercel.app)
-6. [Motion Website](https://motion-website-des.vercel.app) · [code](https://github.com/houtaroudes/motion-website)
+[![Random Web Dev](https://github-readme-stats.shion.dev/api/pin/?username=houtaroudes&repo=Random-Learning-WebDev&theme=tokyonight&hide_border=true&v=3)](https://random-learning-webdev-site.vercel.app)
+[![PixelPodWeb](https://github-readme-stats.shion.dev/api/pin/?username=houtaroudes&repo=PixelPodWeb&theme=tokyonight&hide_border=true&v=3)](https://pixelpodweb.vercel.app)
+
+[![St. Joseph Village](https://github-readme-stats.shion.dev/api/pin/?username=houtaroudes&repo=st-joseph-village&theme=tokyonight&hide_border=true&v=3)](https://st-joseph-village.vercel.app)
+[![Trey KICKs](https://raw.githubusercontent.com/houtaroudes/houtaroudes/main/assets/cards/trey-kicks.svg)](https://trey-kicks.vercel.app)
+
+[![marka.](https://raw.githubusercontent.com/houtaroudes/houtaroudes/main/assets/cards/marka.svg)](https://marka-store-houtaroudes-projects.vercel.app)
+[![Motion Website](https://github-readme-stats.shion.dev/api/pin/?username=houtaroudes&repo=motion-website&theme=tokyonight&hide_border=true&v=3)](https://motion-website-des.vercel.app)
 
 # Tech Stack:
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=react-router&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=flat-square&logo=react%20query&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=flat-square&logo=three.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat-square&logo=vite&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat-square&logo=php&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat-square&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat-square&logo=github&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat-square&logo=vercel&logoColor=white)
